@@ -27,50 +27,50 @@
     }
   ],
   "downloads": {
-    "xmb9": {
-      "version": "0.0.0",
-      "file_name": "downloads/Edge Bold Type Band9.bin",
-      "versionCode": 0
-    },
-    "xmb9p": {
-      "version": "0.0.0",
-      "file_name": "downloads/Edge Bold Type Pro.bin",
-      "versionCode": 0
-    },
-    "xmb10p": {
-      "version": "0.0.0",
-      "file_name": "downloads/Edge Bold Type Pro.bin",
-      "versionCode": 0
-    },
-    "xmrw6": {
-      "version": "0.0.0",
-      "file_name": "downloads/Edge Bold Type RW6.bin",
-      "versionCode": 0
-    },
-    "xmrw5": {
-      "version": "0.0.0",
-      "file_name": "downloads/Edge Bold Type RW6.bin",
-      "versionCode": 0
-    },
     "xmb10": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Edge Bold Type.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb10nfc": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Edge Bold Type.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb11": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Edge Bold Type.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb11nfc": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Edge Bold Type.bin",
-      "versionCode": 0
+      "versionCode": 1
+    },
+    "xmb9": {
+      "version": "0.0.1",
+      "file_name": "downloads/Edge Bold Type Band9.bin",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "0.0.1",
+      "file_name": "downloads/Edge Bold Type Pro.bin",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "0.0.1",
+      "file_name": "downloads/Edge Bold Type Pro.bin",
+      "versionCode": 1
+    },
+    "xmrw6": {
+      "version": "0.0.1",
+      "file_name": "downloads/Edge Bold Type RW6.bin",
+      "versionCode": 1
+    },
+    "xmrw5": {
+      "version": "0.0.1",
+      "file_name": "downloads/Edge Bold Type RW6.bin",
+      "versionCode": 1
     }
   },
   "ext": {
